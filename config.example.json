@@ -1,0 +1,12 @@
+{
+  "apiKey": "",
+  "plan": "go",
+  "model": "muse-ember-1.1",
+  "reasoning_effort": "xhigh",
+  "read_only": false,
+  "budget_usd": 5,
+  "turbo": false,
+  "confirm_dangerous": true,
+  "language": "en",
+  "api_base": ""
+}

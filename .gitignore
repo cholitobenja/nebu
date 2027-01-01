@@ -1,0 +1,54 @@
+# ── Secretos y configuración personal ─────────────────────────────
+config.json
+config.local.json
+.env
+.env.*
+.signing/
+*.key
+*.pem
+*.p12
+*.keychain-db
+
+# ── Datos personales de Nebu (memoria, historial, capturas, voz, backups) ──
+state/
+journal/
+voice/
+backups/
+Trash/
+screenshots/
+artifacts/
+Obsidian/
+obsidian/
+_obsidian_read.txt
+skills/
+sources/
+opencode.json
+.opencode/
+crear_nota_desde_archivo.py
+make_prompt_note.applescript
+AGENTS.md
+
+# ── Apps, binarios y dependencias generadas ───────────────────────
+Nebu.app/
+Skydive.app/
+Dive.app/
+bin/
+node_modules/
+.DS_Store
+*.log
+
+# ── Contenido personal o pesado de este Mac (no es parte del código) ──
+deepseek-harness/
+deepseek-harness-icon/
+homie_video/
+models/
+video_nebu/
+blender/
+install_antigravity/
+nebu_anuncio_music.wav
+nebu_lugarcito/
+nebu/prototipos-chill/
+nebu/dbg.gif
+nebu/test_*.gif
+
+dist/

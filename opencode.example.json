@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/muse-ember-1.1-free",
+  "mcp": {
+    "servers": {
+      "skydive-mac": {
+        "type": "local",
+        "command": ["node", "/ruta/a/tu/nebu/mcp/server.mjs"],
+        "cwd": "/ruta/a/tu/nebu",
+        "pool": true
+      }
+    }
+  }
+}
